@@ -1,0 +1,14 @@
+{
+  "name": "glowing-umbrella",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify:supabase": "node scripts/verify-supabase.mjs",
+    "confirm:email": "node scripts/confirm-user-email.mjs",
+    "setup:auth-email": "node scripts/setup-auth-email.mjs"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "^2.106.2",
+    "dotenv": "^16.4.7"
+  }
+}

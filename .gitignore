@@ -68,7 +68,15 @@ web_modules/
 # dotenv environment variable files
 .env
 .env.*
+supabase/email-templates/generated/
 !.env.example
+mobile/.env
+
+# Expo
+mobile/.expo/
+mobile/.expo-test-bundle/
+mobile/dist/
+expo-env.d.ts
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
